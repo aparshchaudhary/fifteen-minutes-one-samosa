@@ -4,6 +4,9 @@
 **Project ID:** P20 | **Team:** Team 5  
 **University:** Lovely Professional University (LPU)  
 **Location:** Central Food Court (Express Counter 2)  
+**GitHub Repository:** [https://github.com/aparshchaudhary/fifteen-minutes-one-samosa](https://github.com/aparshchaudhary/fifteen-minutes-one-samosa)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/aparshchaudhary/fifteen-minutes-one-samosa)
 
 ---
 
