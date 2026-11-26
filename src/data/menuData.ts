@@ -1,0 +1,121 @@
+import { MenuItem } from '../types';
+
+export const MENU_ITEMS: MenuItem[] = [
+  {
+    id: 'samosa-2',
+    name: 'Samosa (2 pcs)',
+    category: 'Snacks',
+    price: 20,
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80',
+    description: 'Crispy golden pastry stuffed with spiced potatoes and peas, served with mint chutney.',
+    prepTime: '3-5 min',
+    isVeg: true,
+    available: true,
+    rating: 4.8,
+    tags: ['Best Seller', 'Break Favorite']
+  },
+  {
+    id: 'veg-burger',
+    name: 'Veg Burger',
+    category: 'Snacks',
+    price: 50,
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80',
+    description: 'Crispy vegetable patty layered with fresh lettuce, crunchy onions, and spicy mayo.',
+    prepTime: '6-8 min',
+    isVeg: true,
+    available: true,
+    rating: 4.6,
+    tags: ['Popular']
+  },
+  {
+    id: 'paneer-roll',
+    name: 'Paneer Roll',
+    category: 'Snacks',
+    price: 60,
+    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=400&q=80',
+    description: 'Soft paratha wrap packed with marinated cottage cheese, crunchy onions & tangy sauces.',
+    prepTime: '7-10 min',
+    isVeg: true,
+    available: true,
+    rating: 4.9,
+    tags: ['Chef Special']
+  },
+  {
+    id: 'masala-maggi',
+    name: 'Masala Maggi',
+    category: 'Snacks',
+    price: 40,
+    image: 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=400&q=80',
+    description: 'Classic student comfort food cooked with butter, tossed veggies, and double masala.',
+    prepTime: '5-7 min',
+    isVeg: true,
+    available: true,
+    rating: 4.7,
+    tags: ['Must Try']
+  },
+  {
+    id: 'cold-coffee',
+    name: 'Cold Coffee',
+    category: 'Beverages',
+    price: 50,
+    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=400&q=80',
+    description: 'Rich blended iced coffee topped with chocolate drizzle, perfect between rush lectures.',
+    prepTime: '2-4 min',
+    isVeg: true,
+    available: true,
+    rating: 4.8,
+    tags: ['Chilled', 'Quick Pick']
+  },
+  {
+    id: 'grilled-sandwich',
+    name: 'Veg Cheese Sandwich',
+    category: 'Snacks',
+    price: 40,
+    image: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80',
+    description: 'Golden grilled sandwich stuffed with seasoned cucumber, tomatoes, herbs, and cheese.',
+    prepTime: '4-6 min',
+    isVeg: true,
+    available: true,
+    rating: 4.5,
+    tags: ['Toasted']
+  },
+  {
+    id: 'chole-bhature',
+    name: 'Chole Bhature (2 pcs)',
+    category: 'Meals',
+    price: 70,
+    image: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=400&q=80',
+    description: 'Fluffy golden bhature served with rich Amritsari style spicy chole and pickled onions.',
+    prepTime: '8-10 min',
+    isVeg: true,
+    available: true,
+    rating: 4.9,
+    tags: ['Hearty Meal']
+  },
+  {
+    id: 'rajma-chawal',
+    name: 'Rajma Chawal Special',
+    category: 'Meals',
+    price: 65,
+    image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=400&q=80',
+    description: 'Aromatic basmati rice topped with slow-simmered Punjabi rajma and desi ghee tadka.',
+    prepTime: '5-7 min',
+    isVeg: true,
+    available: true,
+    rating: 4.8,
+    tags: ['Campus Favorite']
+  },
+  {
+    id: 'masala-chai',
+    name: 'Masala Chai (Kulhad)',
+    category: 'Beverages',
+    price: 15,
+    image: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80',
+    description: 'Authentic clay cup tea brewed with crushed ginger, cardamom, and fresh milk.',
+    prepTime: '2-3 min',
+    isVeg: true,
+    available: true,
+    rating: 4.9,
+    tags: ['Fresh Brew']
+  }
+];
